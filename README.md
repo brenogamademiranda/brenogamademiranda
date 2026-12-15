@@ -1,8 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Cabeçalho" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:2563EB,50:7C3AED,100:10B981&text=Breno%20Gama%20de%20Miranda&fontColor=ffffff&fontSize=38&fontAlignY=38&desc=Estudante%20de%20Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o&descSize=18&descAlignY=58" />
-
-<br>
+<img width="100%" alt="Breno Gama de Miranda" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:2563EB,50:7C3AED,100:10B981&text=Breno%20Gama%20de%20Miranda&fontColor=ffffff&fontSize=36&fontAlignY=38&desc=Estudante%20de%20Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o&descSize=17&descAlignY=58" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/breno-gama-de-miranda-b9766a2a0)
 [![Instagram](https://img.shields.io/badge/Instagram-7C3AED?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/bren1m_61)
@@ -10,56 +8,41 @@
 
 </div>
 
-<br>
-
 ## Sobre mim
 
-Sou estudante de **Ciência da Computação** e busco me tornar **Desenvolvedor Full Stack**. Tenho experiência no **Tribunal de Justiça de Goiás (TJGO)**, com rotinas administrativas, processos judiciais e suporte de TI, além de conhecimentos em **Design Gráfico**, que me ajudam a pensar em interfaces claras e bem organizadas.
+Estudante de **Ciência da Computação** com foco em me tornar **Desenvolvedor Full Stack**. Tenho experiência no **Tribunal de Justiça de Goiás (TJGO)**, com rotinas administrativas, processos judiciais e suporte de TI, além de conhecimentos em **Design Gráfico**.
 
-| Formação | Experiência | Também |
-| :-- | :-- | :-- |
-| Ciência da Computação | TJGO: rotinas administrativas, processos judiciais e suporte de TI | Design Gráfico |
+## Tecnologias
 
-<br>
+<div align="center">
 
-## Tecnologias e ferramentas
+<table>
+  <tr>
+    <td align="center"><b>Desenvolvimento Web</b></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=html,css,js,vue" alt="HTML5, CSS3, JavaScript, Vue.js" height="44" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Programação</b></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=py,cs" alt="Python, C#" height="44" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Banco de Dados</b></td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=mysql,supabase" alt="MySQL, Supabase" height="44" align="center" />
+      <img src="https://img.shields.io/badge/SQL-2563EB?style=flat-square" alt="SQL" align="center" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Ferramentas</b></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=git,github,docker,figma,vscode" alt="Git, GitHub, Docker, Figma, Visual Studio Code" height="44" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Dados e BI</b></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=powerbi" alt="Power BI" height="44" /></td>
+  </tr>
+</table>
 
-**Desenvolvimento Web**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,vue" alt="HTML5, CSS3, JavaScript, Vue.js" height="44" />
-</p>
-
-**Programação**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=py,cs" alt="Python, C#" height="44" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/SQL-2563EB?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" height="32" />
-</p>
-
-**Banco de dados e APIs**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,supabase" alt="MySQL, Supabase" height="44" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/API%20REST-10B981?style=for-the-badge&logo=fastapi&logoColor=white" alt="APIs REST" height="32" />
-  <img src="https://img.shields.io/badge/Consumo%20de%20APIs-7C3AED?style=for-the-badge&logo=json&logoColor=white" alt="Integração e consumo de APIs" height="32" />
-</p>
-
-**Ferramentas de desenvolvimento**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,figma,vscode" alt="Git, GitHub, Docker, Figma, VS Code" height="44" />
-</p>
-
-**Dados e Business Intelligence**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=powerbi" alt="Power BI" height="44" />
-</p>
-
-<br>
+</div>
 
 ## Estatísticas do GitHub
 
@@ -81,8 +64,6 @@ Sou estudante de **Ciência da Computação** e busco me tornar **Desenvolvedor 
 
 </div>
 
-<br>
-
 ## Projetos em destaque
 
 <div align="center">
@@ -102,12 +83,10 @@ Sou estudante de **Ciência da Computação** e busco me tornar **Desenvolvedor 
 
 </div>
 
-<br>
-
 <div align="center">
 
 ### &ldquo;A tecnologia move o mundo, mas a sede por conhecimento move a tecnologia.&rdquo;
 
-<img width="100%" alt="Rodapé" src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:10B981,50:7C3AED,100:2563EB&section=footer" />
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&height=80&color=0:10B981,50:7C3AED,100:2563EB&section=footer" />
 
 </div>
