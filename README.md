@@ -38,12 +38,12 @@ Estudante de **Ciência da Computação** com foco em me tornar **Desenvolvedor 
   </tr>
   <tr>
     <td align="center"><b>Dados e BI</b></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=powerbi" alt="Power BI" height="44" /></td>
+    <td align="center"><img src="assets/powerbi.png" alt="Power BI" height="64" /></td>
   </tr>
   <tr>
     <td align="center"><b>IA no desenvolvimento</b></td>
     <td align="center">
-      <img src="https://img.shields.io/badge/Antigravity-2563EB?style=for-the-badge&logo=google&logoColor=white" alt="Antigravity" />
+      <img src="assets/antigravity.png" alt="Antigravity" height="64" align="center" />
       <img src="https://img.shields.io/badge/Claude-7C3AED?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
       <img src="https://img.shields.io/badge/DeepSeek-2563EB?style=for-the-badge&logo=deepseek&logoColor=white" alt="DeepSeek" />
       <img src="https://img.shields.io/badge/Blackbox%20AI-10B981?style=for-the-badge" alt="Blackbox AI" />
