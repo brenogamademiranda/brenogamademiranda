@@ -12,7 +12,7 @@
 
 Estudante de **Ciência da Computação** com foco em me tornar **Desenvolvedor Full Stack**. Tenho experiência no **Tribunal de Justiça de Goiás (TJGO)**, com rotinas administrativas, processos judiciais e suporte de TI, além de conhecimentos em **Design Gráfico**. Utilizo ferramentas de **Inteligência Artificial** no desenvolvimento e faço cursos na área de IA.
 
-## Tecnologias
+## Tecnologias (em aprendizado)
 
 <div align="center">
 
